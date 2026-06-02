@@ -1,0 +1,126 @@
+/* Reset básico */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Página */
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #e8f5e9, #f5f5f5);
+    padding: 30px;
+}
+
+/* Título */
+h1{
+    text-align: center;
+    color: white;
+    background: linear-gradient(90deg, #008000, #00c853);
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    font-size: 2rem;
+}
+
+/* Formulário */
+form{
+    max-width: 900px;
+    margin: auto;
+}
+
+/* Fieldsets */
+fieldset{
+    background-color: white;
+    border: 2px solid #00c853;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Legendas */
+legend{
+    font-weight: bold;
+    color: #008000;
+    padding: 0 10px;
+}
+
+/* Labels */
+label{
+    font-weight: bold;
+    color: #333;
+}
+
+/* Inputs gerais */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"],
+input[type="number"],
+input[type="date"],
+input[type="time"],
+input[type="datetime-local"],
+select,
+textarea{
+    width: 100%;
+    max-width: 500px;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+/* Área de texto */
+textarea{
+    resize: vertical;
+}
+
+/* Range */
+input[type="range"]{
+    width: 300px;
+}
+
+/* Arquivo */
+input[type="file"]{
+    margin-top: 5px;
+}
+
+/* Botões */
+input[type="submit"],
+input[type="reset"]{
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 15px;
+    margin-right: 10px;
+    transition: 0.3s;
+}
+
+input[type="submit"]{
+    background-color: #00c853;
+    color: white;
+}
+
+input[type="submit"]:hover{
+    background-color: #009624;
+}
+
+input[type="reset"]{
+    background-color: #f44336;
+    color: white;
+}
+
+input[type="reset"]:hover{
+    background-color: #c62828;
+}
+
+/* Radios e checkboxes */
+input[type="radio"],
+input[type="checkbox"]{
+    margin-right: 5px;
+}
