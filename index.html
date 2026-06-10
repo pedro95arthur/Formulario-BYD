@@ -1,62 +1,82 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
     <title>Formulários</title>
 </head>
+
 <body>
     <h1>Formulário de Reserva de Veículo Elétrico BYD</h1>
     <form method="POST" action="#" enctype="multipart/form-data">
         <fieldset>
             <legend>Dados Pessoais</legend>
-            
+
             <label for="nome">Nome Completo:</label><br>
             <input type="text" name="nome" id="nome" size="25" placeholder="Digite seu nome Completo" required><br><br>
-            
+
             <label for="email">Email:</label><br>
             <input type="email" name="email" id="email" size="20" placeholder="seuemail@exemplo.com" required><br><br>
 
             <label for="tel">Telefone (formato (XX) XXXXX-XXXX):</label><br>
-            <input type="tel" name="tel" id="tel" size="20" placeholder="(11) 91234-5678" pattern="\([0-9]{2}\) [0-9]{5}-[0-9]{4}" required><br><br>
+            <input type="tel" name="tel" id="tel" size="20" placeholder="(11) 91234-5678"
+                pattern="\([0-9]{2}\) [0-9]{5}-[0-9]{4}" required><br><br>
 
             <label for="senha">Crie uma senha:</label><br>
-            <input type="password" name="senha" id="senha" minlength="8" maxlength="20" size="20" placeholder="Digite sua senha" required><br><br>
+            <input type="password" name="senha" id="senha" minlength="8" maxlength="20" size="20"
+                placeholder="Digite sua senha" required><br><br>
 
             <label for="idade">Idade:</label><br>
-            <input type="number" name="idade" id="idade" placeholder="Sua idade" step="1" min="1" max="100" required><br><br>
-            
+            <input type="number" name="idade" id="idade" placeholder="Sua idade" step="1" min="1" max="100"
+                required><br><br>
+
             <label for="estado">Estado de entrega:</label><br>
             <select name="estado" id="estado" required>
-            <option value="" selected>--Selecione seu estado--</option>
-            <option value="AC">Acre</option>
-            <option value="AL">Alagoas</option>
-            <option value="AP">Amapá</option>
-            <option value="AM">Amazonas</option>
-            <option value="BA">Bahia</option>
-            <option value="CE">Ceará</option>
-            <option value="DF">Distrito Federal</option>
-            <option value="ES">Espírito Santo</option>
-            <option value="GO">Goiás</option>
-            <option value="MA">Maranhão</option>
-            <option value="MT">Mato Grosso</option>
-            <option value="MS">Mato Grosso do Sul</option>
-            <option value="MG">Minas Gerais</option>
-            <option value="PA">Pará</option>
-            <option value="PB">Paraíba</option>
-            <option value="PR">Paraná</option>
-            <option value="PE">Pernambuco</option>
-            <option value="PI">Piauí</option>
-            <option value="RJ">Rio de Janeiro</option>
-            <option value="RN">Rio Grande do Norte</option>
-            <option value="RS">Rio Grande do Sul</option>
-            <option value="RO">Rondônia</option>
-            <option value="RR">Roraima</option>
-            <option value="SC">Santa Catarina</option>
-            <option value="SP">São Paulo</option>
-            <option value="SE">Sergipe</option>
-            <option value="TO">Tocantins</option>
+                <option value="" selected>--Selecione seu estado--</option>
+
+                <optgroup label="Norte">
+                    <option value="AC">Acre</option>
+                    <option value="AP">Amapá</option>
+                    <option value="AM">Amazonas</option>
+                    <option value="PA">Pará</option>
+                    <option value="RO">Rondônia</option>
+                    <option value="RR">Roraima</option>
+                    <option value="TO">Tocantins</option>
+                </optgroup>
+
+                <optgroup label="Nordeste">
+                    <option value="AL">Alagoas</option>
+                    <option value="BA">Bahia</option>
+                    <option value="CE">Ceará</option>
+                    <option value="MA">Maranhão</option>
+                    <option value="PB">Paraíba</option>
+                    <option value="PE">Pernambuco</option>
+                    <option value="PI">Piauí</option>
+                    <option value="RN">Rio Grande do Norte</option>
+                    <option value="SE">Sergipe</option>
+                </optgroup>
+
+                <optgroup label="Centro-Oeste">
+                    <option value="DF">Distrito Federal</option>
+                    <option value="GO">Goiás</option>
+                    <option value="MT">Mato Grosso</option>
+                    <option value="MS">Mato Grosso do Sul</option>
+                </optgroup>
+
+                <optgroup label="Sudeste">
+                    <option value="ES">Espírito Santo</option>
+                    <option value="MG">Minas Gerais</option>
+                    <option value="RJ">Rio de Janeiro</option>
+                    <option value="SP">São Paulo</option>
+                </optgroup>
+
+                <optgroup label="Sul">
+                    <option value="PR">Paraná</option>
+                    <option value="RS">Rio Grande do Sul</option>
+                    <option value="SC">Santa Catarina</option>
+                </optgroup>
             </select><br><br>
 
             <label for="cnh">Envie uma foto da sua CNH:</label><br>
@@ -67,7 +87,7 @@
 
         <fieldset>
             <legend>Escolha do carro:</legend>
-           
+
             <label>Escolha um modelo:</label><br>
             <input type="radio" name="modelo" id="seal" value="BYD Seal" required>
             <label for="seal">BYD Seal</label><br>
@@ -93,7 +113,7 @@
         </fieldset><br>
 
         <fieldset>
-           
+
             <legend>Entrega</legend>
             <label for="data">Data desejada para entrega:</label><br>
             <input type="date" name="data" id="data"><br><br>
@@ -103,34 +123,39 @@
 
             <label for="mes">Mês da compra:</label><br>
             <input type="datetime-local" name="mes" id="mes"><br><br>
-            
+
         </fieldset><br>
 
         <fieldset>
-            
+
             <legend>Sua Opinião</legend>
             <label for="opiniao">Conte qual é a sua expectativa sobre o carro:</label><br>
-            <textarea name="opiniao" id="opiniao" rows="5" cols="40" placeholder="Exemplo: Espero que o carro tenha boa autonomia, seja confortável, silencioso e impressione os vizinhos!"></textarea><br><br>
+            <textarea name="opiniao" id="opiniao" rows="5" cols="40"
+                placeholder="Exemplo: Espero que o carro tenha boa autonomia, seja confortável, silencioso e impressione os vizinhos!"></textarea><br><br>
         </fieldset>
 
         <fieldset>
-           
+
             <legend>Avaliação dos Modelos BYD</legend>
 
             <label for="plus">Avalie o BYD Dolphin Plus:</label><br>
-            <input type="number" name="plus" id="plus" placeholder="0 a 5 estrelas" step="1" min="1" max="5" required><br><br>
+            <input type="number" name="plus" id="plus" placeholder="0 a 5 estrelas" step="1" min="1" max="5"
+                required><br><br>
 
-             <label for="gs">Avalie o BYD GS:</label><br>
-            <input type="number" name="gs" id="gs" placeholder="0 a 5 estrelas" step="1" min="1" max="5" required><br><br>
+            <label for="gs">Avalie o BYD GS:</label><br>
+            <input type="number" name="gs" id="gs" placeholder="0 a 5 estrelas" step="1" min="1" max="5"
+                required><br><br>
 
-             <label for="mini">Avalie o BYD Mini:</label><br>
-            <input type="number" name="mini" id="mini" placeholder="0 a 5 estrelas" step="1" min="1" max="5" required><br><br>
+            <label for="mini">Avalie o BYD Mini:</label><br>
+            <input type="number" name="mini" id="mini" placeholder="0 a 5 estrelas" step="1" min="1" max="5"
+                required><br><br>
         </fieldset><br>
 
-            <input type="submit" value="Enviar"> <input type="reset" value="Limpar">
+        <input type="submit" value="Enviar"> <input type="reset" value="Limpar">
 
         <!-- Pedro Arthur Martins Araujo -->
 
     </form>
 </body>
+
 </html>
